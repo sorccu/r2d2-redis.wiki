@@ -1,1 +1,1 @@
-Current status is that I deleted and recreated r2d2-redis in GitHub, and Travis CI doesn't recognise it anymore. The build was passing against stable, beta, and nightly. Once it is running again I'll contact [sfackler](https://github.com/sfackler) and [mitsuhiko](https://github.com/mitsuhiko/redis-rs) to let them know what I've done before marking it as 0.0.1 release.
+Current status is I'll contact [sfackler](https://github.com/sfackler) and [mitsuhiko](https://github.com/mitsuhiko/redis-rs) to let them know what I've done before marking it as 0.0.1 release.
